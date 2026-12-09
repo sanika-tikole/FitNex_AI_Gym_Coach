@@ -1,6 +1,6 @@
 # FitNex AI Gym Coach
 
-###### live demo:-```https://fitnex-ai-gym-coach.streamlit.app/```
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://fitnex-ai-gym-coach.streamlit.app/)
 
 <div align="center">
 
